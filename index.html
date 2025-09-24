@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>verificar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<body>
+    <header>
+        <h1>
+            verificador de dados
+        </h1>
+        <p>preencha seu ano de nascimento em baixo</p>
+    </header>
+    <section>
+        <div>
+         <p>seu ano de nascimento foi em?
+                <input type="number" name="txtano" id="txtano" min="0" placeholder="digite algo">
+         </p>
+         <p>sexo:
+            <input type="radio" name="radsex" id="masc" value="masculino" checked>
+            <label for="masc">masculino</label>
+            <input type="radio" name="radsex" id="fema" value="feminino">
+            <label for="fema">feminino</label>
+         </p>
+         <p>
+            <button onclick="verificar()">verificar</button>
+         </p>
+        </div>
+        <div id="result">
+            seu resultado é?:
+        </div>
+        <div>
+            <img id="img" src="" alt="">
+        </div>
+    </section>
+    <footer>
+        <p>&copy;made in angelpardo</p>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
